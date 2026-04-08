@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-quantum-900 text-white overflow-x-hidden;
+  }
+}
+
+/* Custom scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-quantum-900;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-quantum-800 rounded;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-quantum-secondary;
+}
